@@ -93,7 +93,7 @@ namespace Repaso
         {
             LeerEmpleado();
             Mostrar (); 
-            x
+            
         }
     }
 }
